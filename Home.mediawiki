@@ -1,0 +1,6 @@
+*h1
+**h2
+-faefa
+-fea
+-feafeawaw
+Welcome to the scratch wiki!
