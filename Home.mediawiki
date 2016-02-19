@@ -1,6 +1,7 @@
 *h1
 **h2
--faefa
--fea
--feafeawaw
++faefa
++fea
++feafeawaw
+
 Welcome to the scratch wiki!
